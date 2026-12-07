@@ -74,4 +74,6 @@ Build output is written to `.pio/build/` and is not committed to source control.
 
 ## License
 
-No license has been specified. Add a `LICENSE` file before using this project in a public repository if reuse terms are intended.
+The original project code is licensed under the MIT License; see `LICENSE` for details.
+Third-party files, including the Texas Instruments Tiva Peripheral Driver Library,
+remain under their respective licenses and copyright notices included with those files.
